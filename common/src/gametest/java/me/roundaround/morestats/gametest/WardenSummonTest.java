@@ -26,10 +26,11 @@ public class WardenSummonTest implements ClientTest {
               .setValue(SculkShriekerBlock.SHRIEKING, false)
       );
 
-      world.runOnServerPlayer((player) -> player.getWardenSpawnTracker().ifPresent((tracker) -> {
+      world.runOnServerPlayer((player) -> {
+        var tracker = player.getWardenSpawnTracker();
         tracker.reset();
         tracker.setWarningLevel(3);
-      }));
+      });
 
       world.lookSouth();
       world.moveForward(20);

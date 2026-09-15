@@ -26,8 +26,9 @@ public abstract class EntityMixin {
   @Shadow
   public PortalProcessor portalProcess;
 
+  // 26.3 split the guarded teleport out of handlePortal into teleportToPortalDestination.
   @Inject(
-      method = "handlePortal", at = @At(
+      method = "teleportToPortalDestination", at = @At(
       value = "INVOKE",
       target = "Lnet/minecraft/world/entity/Entity;teleport(Lnet/minecraft/world/level/portal/TeleportTransition;)" +
                "Lnet/minecraft/world/entity/Entity;"
