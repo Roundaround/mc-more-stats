@@ -68,5 +68,11 @@ Track more stats in your Minecraft worlds. Can be viewed on the same screen as t
 - **Time Spent Nauseous** &nbsp; *(from noxious gas, nether portals, etc.)*
 - **Babies Age-Locked** &nbsp; *(baby animals prevented from growing up)*
 - **Babies Age-Unlocked** &nbsp; *(baby animals allowed to grow up again)*
-- **Times Bounced** &nbsp; *(off slime blocks, beds, etc.)*
+- **Times Bounced** &nbsp; *(off slime blocks, beds, shelf mushrooms, etc.)*
 - **Times Launched by Geyser**
+- **Times Sat on a Cushion**
+- **Time Spent Sitting on Cushions**
+- **Blocks Transformed** &nbsp; *(every strip, till, path, scrape or other right-click block transformation, including ones added by data packs)*
+- **Blocks Stripped or Scraped** &nbsp; *(with an axe)*
+- **Blocks Tilled** &nbsp; *(with a hoe)*
+- **Paths Made** &nbsp; *(with a shovel)*

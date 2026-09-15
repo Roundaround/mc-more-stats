@@ -5,6 +5,7 @@ import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.world.effect.MobEffectInstance;
 import net.minecraft.world.effect.MobEffectUtil;
 import net.minecraft.world.effect.MobEffects;
+import net.minecraft.world.entity.decoration.Cushion;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.ItemStack;
 import org.spongepowered.asm.mixin.Mixin;
@@ -69,6 +70,9 @@ public abstract class ServerPlayerMixin {
 
     if (self.hasEffect(MobEffects.NAUSEA)) {
       self.awardStat(MoreStats.NAUSEA_TIME);
+    }
+    if (self.getVehicle() instanceof Cushion) {
+      self.awardStat(MoreStats.CUSHION_TIME);
     }
   }
 

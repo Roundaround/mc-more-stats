@@ -92,6 +92,12 @@ public final class MoreStats {
   public static final Identifier BABY_AGE_UNLOCKED = register("baby_age_unlocked", StatFormatter.DEFAULT);
   public static final Identifier BOUNCE = register("bounce", StatFormatter.DEFAULT);
   public static final Identifier GEYSER_LAUNCH = register("geyser_launch", StatFormatter.DEFAULT);
+  public static final Identifier CUSHION_SIT = register("cushion_sit", StatFormatter.DEFAULT);
+  public static final Identifier CUSHION_TIME = register("cushion_time", StatFormatter.TIME);
+  public static final Identifier BLOCK_TRANSFORM = register("block_transform", StatFormatter.DEFAULT);
+  public static final Identifier AXE_TRANSFORM = register("axe_transform", StatFormatter.DEFAULT);
+  public static final Identifier HOE_TRANSFORM = register("hoe_transform", StatFormatter.DEFAULT);
+  public static final Identifier SHOVEL_TRANSFORM = register("shovel_transform", StatFormatter.DEFAULT);
 
   private static Identifier register(String id, StatFormatter formatter) {
     Identifier identifier = Identifier.fromNamespaceAndPath(Constants.MOD_ID, id);
