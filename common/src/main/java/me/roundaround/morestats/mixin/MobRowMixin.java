@@ -88,17 +88,10 @@ public abstract class MobRowMixin {
   }
 
   @Inject(
-      method = "extractContent(Lnet/minecraft/client/gui/GuiGraphicsExtractor;IIZF)V",
+      method = "extractContent(Lnet/minecraft/client/gui/GuiGraphicsExtractor;Z)V",
       at = @At(value = "RETURN")
   )
-  private void morestats$onExtractContent(
-      GuiGraphicsExtractor graphics,
-      int mouseX,
-      int mouseY,
-      boolean hovered,
-      float a,
-      CallbackInfo info
-  ) {
+  private void morestats$onExtractContent(GuiGraphicsExtractor graphics, boolean hovered, CallbackInfo info) {
     Font font = Minecraft.getInstance().font;
     int x = this.morestats$self().getContentX();
     int y = this.morestats$self().getContentY();
@@ -106,19 +99,19 @@ public abstract class MobRowMixin {
     graphics.text(font,
         this.morestats$damagedText,
         x + 2 + 10,
-        y + 1 + font.lineHeight * 3,
+        y + 2 + font.lineHeight * 3,
         this.morestats$damagedAny ? CommonColors.LIGHTER_GRAY : CommonColors.GRAY
     );
     graphics.text(font,
         this.morestats$damagedByText,
         x + 2 + 10,
-        y + 1 + font.lineHeight * 4,
+        y + 2 + font.lineHeight * 4,
         this.morestats$damagedByAny ? CommonColors.LIGHTER_GRAY : CommonColors.GRAY
     );
     graphics.text(font,
         this.morestats$totemsPoppedByText,
         x + 2 + 10,
-        y + 1 + font.lineHeight * 5,
+        y + 2 + font.lineHeight * 5,
         this.morestats$totemsPoppedByAny ? CommonColors.LIGHTER_GRAY : CommonColors.GRAY
     );
   }
