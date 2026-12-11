@@ -60,5 +60,9 @@
   "stat.morestats.block_transform": "Blocks Transformed",
   "stat.morestats.axe_transform": "Blocks Stripped or Scraped",
   "stat.morestats.hoe_transform": "Blocks Tilled",
-  "stat.morestats.shovel_transform": "Paths Made"
+  "stat.morestats.shovel_transform": "Paths Made",
+  "stat.morestats.freezing_effect_time": "Time with Freezing Effect",
+  "stat.morestats.brittle_ice_break": "Brittle Ice Broken",
+  "stat.morestats.stalagmite_damage": "Damage from Stalagmites",
+  "stat.morestats.stalagmite_totem_pop": "Totems Popped from Stalagmites"
 }

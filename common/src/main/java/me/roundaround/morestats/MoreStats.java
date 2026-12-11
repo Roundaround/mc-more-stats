@@ -98,6 +98,10 @@ public final class MoreStats {
   public static final Identifier AXE_TRANSFORM = register("axe_transform", StatFormatter.DEFAULT);
   public static final Identifier HOE_TRANSFORM = register("hoe_transform", StatFormatter.DEFAULT);
   public static final Identifier SHOVEL_TRANSFORM = register("shovel_transform", StatFormatter.DEFAULT);
+  public static final Identifier FREEZING_EFFECT_TIME = register("freezing_effect_time", StatFormatter.TIME);
+  public static final Identifier BRITTLE_ICE_BREAK = register("brittle_ice_break", StatFormatter.DEFAULT);
+  public static final Identifier STALAGMITE_DAMAGE = register("stalagmite_damage", StatFormatter.DIVIDE_BY_TEN);
+  public static final Identifier STALAGMITE_TOTEM_POP = register("stalagmite_totem_pop", StatFormatter.DEFAULT);
 
   private static Identifier register(String id, StatFormatter formatter) {
     Identifier identifier = Identifier.fromNamespaceAndPath(Constants.MOD_ID, id);

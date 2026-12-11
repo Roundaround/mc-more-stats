@@ -51,6 +51,8 @@ public abstract class LivingEntityMixin {
       player.awardStat(MoreStats.FIRE_TOTEM_POP);
     } else if (source == damageSources.freeze()) {
       player.awardStat(MoreStats.POWDER_SNOW_TOTEM_POP);
+    } else if (source == damageSources.stalagmite()) {
+      player.awardStat(MoreStats.STALAGMITE_TOTEM_POP);
     }
   }
 

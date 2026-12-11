@@ -71,6 +71,10 @@ public abstract class ServerPlayerMixin {
     if (self.hasEffect(MobEffects.NAUSEA)) {
       self.awardStat(MoreStats.NAUSEA_TIME);
     }
+
+    if (self.hasEffect(MobEffects.FREEZING) && self.canFreeze()) {
+      self.awardStat(MoreStats.FREEZING_EFFECT_TIME);
+    }
     if (self.getVehicle() instanceof Cushion) {
       self.awardStat(MoreStats.CUSHION_TIME);
     }

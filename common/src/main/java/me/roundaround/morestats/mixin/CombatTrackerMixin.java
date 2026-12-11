@@ -66,6 +66,8 @@ public abstract class CombatTrackerMixin {
       player.awardStat(MoreStats.FIRE_DAMAGE, amount);
     } else if (source == damageSources.freeze()) {
       player.awardStat(MoreStats.POWDER_SNOW_DAMAGE, amount);
+    } else if (source == damageSources.stalagmite()) {
+      player.awardStat(MoreStats.STALAGMITE_DAMAGE, amount);
     }
   }
 }

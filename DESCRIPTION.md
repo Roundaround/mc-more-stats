@@ -21,7 +21,7 @@ Track more stats in your Minecraft worlds. Can be viewed on the same screen as t
 - **Totems Popped from Drowning**
 - **Totems Popped from Starving**
 - **Totems Popped from Fire**
-- **Totems Popped from Freezing** &nbsp; *(from powdered snow)*
+- **Totems Popped from Freezing** &nbsp; *(from powdered snow or the Freezing effect)*
 - **Close Calls** &nbsp; *(got down to 2 or fewer hearts and lived)*
 - **Close Close Calls** &nbsp; *(got down to half a heart and lived)*
 - **Time with Beacon Effects**
@@ -38,7 +38,7 @@ Track more stats in your Minecraft worlds. Can be viewed on the same screen as t
 - **Damage from Crunches**
 - **Damage from Drowning**
 - **Damage from Starving**
-- **Damage from Freezing** &nbsp; *(from powdered snow)*
+- **Damage from Freezing** &nbsp; *(from powdered snow or the Freezing effect)*
 - **Damage from Ender Pearls**
 - **Distance by Ender Pearls**
 - **Levels by Anvil** &nbsp; *(number of levels spent at an anvil)*
@@ -65,6 +65,10 @@ Track more stats in your Minecraft worlds. Can be viewed on the same screen as t
 - **Blocks Stripped or Scraped** &nbsp; *(with an axe)*
 - **Blocks Tilled** &nbsp; *(with a hoe)*
 - **Paths Made** &nbsp; *(with a shovel)*
+- **Time with Freezing Effect** &nbsp; *(only while it's freezing you; leather armor or being on fire pauses it)*
+- **Brittle Ice Broken** &nbsp; *(by standing on it until it gives way)*
+- **Damage from Stalagmites** &nbsp; *(landing on an upward icicle or pointed dripstone)*
+- **Totems Popped from Stalagmites**
 
 </details>
 
